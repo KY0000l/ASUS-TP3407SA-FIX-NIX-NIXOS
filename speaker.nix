@@ -38,7 +38,7 @@ lib.mkIf config.hardware.asusfix.speaker.enable {
       ExecStartPre = waitForSound;
       ExecStart = [
         "-${sound-fix}/bin/sound-fix"
-        "${pkgs.coreutils}/bin/sleep 3"
+        "${pkgs.coreutils}/bin/sleep 5"
         "${sound-fix}/bin/sound-fix"
       ];
     };
